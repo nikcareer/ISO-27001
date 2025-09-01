@@ -1,0 +1,32 @@
+# Information Security Management System (ISMS) Introduction for Bros Traders (Original name changed due for confidentiality)
+
+## Overview
+This project focuses on **introducing an Information Security Management System (ISMS)** based on ISO 27001 principles at Bros Traders, a relatively new firm. It is **not a full ISO 27001 implementation or audit project for certification purposes** but aims to establish foundational security controls and best practices to improve the company’s information security posture.
+
+## Project Goals
+- Establish a risk-aware, security-focused culture within Bros Traders  
+- Identify key information assets and potential risks  
+- Develop and implement basic security policies, controls, and procedures  
+- Promote ongoing security awareness among staff  
+- Lay the groundwork for future scalable and mature ISMS development  
+
+## Scope
+- Initial development and documentation of ISMS components tailored to the organization's size and complexity  
+- Practical controls aligned with ISO 27001, without aiming for formal certification  
+- Focus on protecting customer data, financial records, business continuity, and online assets  
+
+## Disclaimer
+This project is designed for educational and organizational improvement purposes and **does not guarantee ISO 27001 certification readiness or compliance**.
+
+## Contents
+- Risk assessment and treatment plans  
+- Security policy templates  
+- Implementation checklists  
+- Awareness materials  
+- Document templates  
+
+## Contribution
+Contributions and suggestions are welcome to enhance the ISMS framework adopted here.
+```
+
+This markdown can be copied directly into a GitHub README.md file. Let me know if you want help with anything else!
